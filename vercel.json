@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "routes": [
+    { "src": "/", "dest": "/static-frontend/static-landing.html" },
+    { "src": "/directory", "dest": "/static-frontend/directory.html" },
+    { "src": "/about", "dest": "/static-frontend/about.html" },
+    { "src": "/contact", "dest": "/static-frontend/contact.html" }
+  ]
+}
